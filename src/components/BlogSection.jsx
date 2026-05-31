@@ -61,7 +61,7 @@ export default function BlogSection() {
           className="text-center mb-14"
         >
           <span className="inline-block text-sm font-bold text-primary tracking-widest uppercase mb-3">
-            Blog
+            Nuestro blog
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">
             Nuestras últimas publicaciones
