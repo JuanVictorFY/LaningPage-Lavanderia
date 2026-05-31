@@ -238,7 +238,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-gray-500 text-xs">
-            © {new Date().getFullYear()} Jireh. Todos los derechos reservados.
+            © {new Date().getFullYear()} Jireh Lavandería. Todos los derechos reservados.
           </p>
           <div className="flex gap-4">
             {["Política de privacidad", "Términos de uso", "Cookies"].map((link) => (
