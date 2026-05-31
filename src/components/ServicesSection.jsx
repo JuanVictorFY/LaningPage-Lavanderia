@@ -73,7 +73,7 @@ export default function ServicesSection() {
             Lo que ofrecemos
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">
-            Explora nuestros servicios
+            Nuestros servicios de lavandería
           </h2>
           <p className="mt-4 text-gray-500 max-w-xl mx-auto">
             Desde lavado cotidiano hasta limpiezas especializadas y planchado profesional — tenemos
