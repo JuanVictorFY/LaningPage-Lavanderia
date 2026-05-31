@@ -49,8 +49,8 @@ export default function HeroSection() {
   return (
     <section
       id="home"
+      aria-label="Sección principal de Jireh Lavandería"
       className="relative min-h-screen bg-primary overflow-hidden flex items-center pt-20"
-
       onMouseMove={handleMouseMove}
     >
       {/* Burbujas animadas */}
