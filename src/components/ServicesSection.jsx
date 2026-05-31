@@ -34,6 +34,16 @@ const SERVICES = [
     accent: "#EC4899",
     glow: "rgba(236,72,153,0.22)",
   },
+  {
+    icon: WashingMachine,
+    title: "Planchado profesional",
+    description:
+      "Acabado impecable para cada prenda. Nuestro servicio de planchado mantiene tus uniformes y ropa formal perfectos para cualquier ocasión.",
+    iconBg:  "bg-blue-100",
+    iconColor: "text-blue-500",
+    accent: "#3B82F6",
+    glow: "rgba(59,130,246,0.22)",
+  },
 ];
 
 const cardVariant = {
