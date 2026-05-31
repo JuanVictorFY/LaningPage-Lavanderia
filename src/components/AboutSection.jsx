@@ -83,8 +83,9 @@ export default function AboutSection() {
               Más de 15 años cuidando tu ropa con pasión y experiencia
             </h2>
             <p className="text-gray-500 leading-relaxed mb-6">
-              En <strong className="text-dark">Jireh</strong> combinamos tecnología de punta con
-              atención personalizada para devolverle a cada prenda su mejor versión. Tu ropa está
+              En <strong className="text-dark">Jireh</strong> nacimos con una misión clara: hacer
+              la vida más fácil a las familias. Combinamos tecnología de punta con atención
+              personalizada para devolverle a cada prenda su mejor versión. Tu ropa siempre está
               en las mejores manos.
             </p>
 
