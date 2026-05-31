@@ -88,7 +88,7 @@ export default function ProcessSection() {
           className="text-center mb-16"
         >
           <span className="inline-block text-sm font-bold text-primary tracking-widest uppercase mb-3">
-            Nuestro proceso
+            Cómo funciona
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">¿Cómo trabajamos?</h2>
           <p className="mt-4 text-gray-500 max-w-lg mx-auto">
