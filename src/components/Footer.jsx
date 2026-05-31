@@ -159,6 +159,9 @@ export default function Footer() {
                 <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
                 Av. Principal 123, Ciudad Limpia, CL 10001
               </p>
+              <p className="text-gray-400 text-sm pl-6">
+                Lun–Sáb: 7:00 am – 9:00 pm
+              </p>
             </div>
           </motion.div>
         </div>
