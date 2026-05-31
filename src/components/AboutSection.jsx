@@ -109,7 +109,7 @@ export default function AboutSection() {
               whileTap={{ scale: 0.97 }}
               className="group inline-flex items-center gap-2 px-7 py-3.5 bg-primary text-white font-semibold rounded-full shadow-md"
             >
-              Conocer más
+              Descubrir Jireh
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </motion.a>
           </motion.div>
