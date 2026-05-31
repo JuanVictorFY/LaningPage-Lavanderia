@@ -7,8 +7,8 @@ const STEPS = [
   {
     number: "01",
     icon: Phone,
-    title: "Llámanos",
-    description: "Haz tu pedido por teléfono, app o sitio web en segundos.",
+    title: "Solicita",
+    description: "Haz tu pedido por teléfono, app o sitio web en menos de 60 segundos.",
     color: "#2cc2d1",
     ringColor: "ring-primary/30",
     lightBg: "bg-primary/10",
@@ -58,7 +58,7 @@ function AnimatedLine({ isInView }) {
   }, [isInView, progress]);
 
   return (
-    <div className="hidden lg:block absolute top-14 left-[12.5%] right-[12.5%] h-px bg-gray-200 overflow-hidden z-0">
+    <div className="hidden lg:block absolute top-14 left-[12.5%] right-[12.5%] h-0.5 bg-gray-200 overflow-hidden z-0">
       <motion.div style={{ width }} className="h-full bg-primary/50 origin-left" />
     </div>
   );
@@ -76,7 +76,7 @@ export default function ProcessSection() {
   const { ref, isInView } = useScrollAnimation();
 
   return (
-    <section className="py-24 bg-slate-50">
+    <section id="process" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Encabezado */}
@@ -88,11 +88,12 @@ export default function ProcessSection() {
           className="text-center mb-16"
         >
           <span className="inline-block text-sm font-bold text-primary tracking-widest uppercase mb-3">
-            Nuestro proceso
+            Cómo funciona
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">¿Cómo trabajamos?</h2>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">4 pasos hacia ropa impecable</h2>
           <p className="mt-4 text-gray-500 max-w-lg mx-auto">
-            Un proceso simple y sin complicaciones, diseñado para encajar en tu vida.
+            Un proceso rápido, sencillo y sin complicaciones. Tú nos dices cuándo, nosotros nos
+            encargamos del resto.
           </p>
         </motion.div>
 

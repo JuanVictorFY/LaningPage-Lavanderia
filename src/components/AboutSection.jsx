@@ -6,6 +6,7 @@ const PERKS = [
   "Productos de limpieza ecológicos y respetuosos con el medio ambiente",
   "Personal certificado y con amplia experiencia en lavandería",
   "Recogida y entrega gratuita en tu puerta",
+  "Seguimiento en tiempo real de tu pedido desde la app",
 ];
 
 const containerVariant = {
@@ -63,7 +64,7 @@ export default function AboutSection() {
               transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
               className="absolute -right-6 top-1/3 bg-white rounded-2xl shadow-xl p-4 border border-gray-100"
             >
-              <p className="text-3xl font-extrabold text-primary">10+</p>
+              <p className="text-3xl font-extrabold text-primary">15+</p>
               <p className="text-xs text-gray-500 font-medium mt-0.5">Años de experiencia</p>
             </motion.div>
           </motion.div>
@@ -76,14 +77,15 @@ export default function AboutSection() {
             transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1], delay: 0.1 }}
           >
             <span className="inline-block text-sm font-bold text-primary tracking-widest uppercase mb-3">
-              Nosotros
+              Nuestra historia
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-dark leading-tight mb-5">
-              Somos diferentes en la industria de la lavandería y limpieza
+              Más de 15 años cuidando tu ropa con pasión y experiencia
             </h2>
             <p className="text-gray-500 leading-relaxed mb-6">
-              En <strong className="text-dark">Jireh</strong> combinamos tecnología de punta con
-              atención personalizada para devolverle a cada prenda su mejor versión. Tu ropa está
+              En <strong className="text-dark">Jireh</strong> nacimos con una misión clara: hacer
+              la vida más fácil a las familias. Combinamos tecnología de punta con atención
+              personalizada para devolverle a cada prenda su mejor versión. Tu ropa siempre está
               en las mejores manos.
             </p>
 
@@ -107,7 +109,7 @@ export default function AboutSection() {
               whileTap={{ scale: 0.97 }}
               className="group inline-flex items-center gap-2 px-7 py-3.5 bg-primary text-white font-semibold rounded-full shadow-md"
             >
-              Conocer más
+              Descubrir Jireh
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </motion.a>
           </motion.div>
