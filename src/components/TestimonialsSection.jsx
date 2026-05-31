@@ -114,7 +114,7 @@ export default function TestimonialsSection() {
               initial="enter"
               animate="center"
               exit="exit"
-              className="bg-slate-50 rounded-3xl p-8 md:p-12 text-center relative shadow-sm"
+              className="bg-gray-50 rounded-3xl p-8 md:p-12 text-center relative shadow-sm"
             >
               <motion.div
                 initial={{ scale: 0 }}
