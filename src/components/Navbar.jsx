@@ -57,8 +57,8 @@ export default function Navbar() {
       animate="visible"
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-white/96 backdrop-blur-lg shadow-[0_2px_24px_rgba(44,194,209,0.12)]"
-          : "bg-white/80 backdrop-blur-sm"
+          ? "bg-white/96 backdrop-blur-lg shadow-[0_2px_24px_rgba(44,194,209,0.14)]"
+          : "bg-white/85 backdrop-blur-md"
       }`}
     >
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
