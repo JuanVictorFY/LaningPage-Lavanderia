@@ -40,6 +40,7 @@ const ALL_AVATARS = [
   "https://i.pravatar.cc/80?img=23",
   "https://i.pravatar.cc/80?img=32",
   "https://i.pravatar.cc/80?img=55",
+  "https://i.pravatar.cc/80?img=8",
 ];
 
 const slideVariant = {
