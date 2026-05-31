@@ -64,7 +64,7 @@ export default function AboutSection() {
               transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
               className="absolute -right-6 top-1/3 bg-white rounded-2xl shadow-xl p-4 border border-gray-100"
             >
-              <p className="text-3xl font-extrabold text-primary">10+</p>
+              <p className="text-3xl font-extrabold text-primary">15+</p>
               <p className="text-xs text-gray-500 font-medium mt-0.5">Años de experiencia</p>
             </motion.div>
           </motion.div>
