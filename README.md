@@ -44,3 +44,7 @@ src/
   main.jsx              # Punto de entrada de la aplicación
   index.css             # Estilos globales y variables CSS
 ```
+
+## Licencia
+
+MIT © 2025 Jireh Lavandería. Todos los derechos reservados.
