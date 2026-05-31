@@ -64,7 +64,7 @@ export default function BlogSection() {
             Nuestro blog
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">
-            Nuestras últimas publicaciones
+            Consejos y novedades de lavandería
           </h2>
         </motion.div>
 
