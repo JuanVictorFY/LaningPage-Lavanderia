@@ -90,7 +90,7 @@ export default function ProcessSection() {
           <span className="inline-block text-sm font-bold text-primary tracking-widest uppercase mb-3">
             Cómo funciona
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">¿Cómo trabajamos?</h2>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">4 pasos hacia ropa impecable</h2>
           <p className="mt-4 text-gray-500 max-w-lg mx-auto">
             Un proceso simple y sin complicaciones, diseñado para encajar en tu vida.
           </p>
