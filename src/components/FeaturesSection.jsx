@@ -111,7 +111,7 @@ export default function FeaturesSection() {
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.5 }}
                   src="https://images.unsplash.com/photo-1521656958802-c50e5a3bde90?w=600&q=80"
-                  alt="Cliente feliz con ropa limpia de Jireh"
+                  alt="Cliente satisfecha con ropa perfectamente limpia y doblada de Jireh"
                   className="w-full h-full object-cover"
                 />
               </div>
