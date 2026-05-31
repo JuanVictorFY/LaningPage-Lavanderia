@@ -92,7 +92,8 @@ export default function ProcessSection() {
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">4 pasos hacia ropa impecable</h2>
           <p className="mt-4 text-gray-500 max-w-lg mx-auto">
-            Un proceso simple y sin complicaciones, diseñado para encajar en tu vida.
+            Un proceso rápido, sencillo y sin complicaciones. Tú nos dices cuándo, nosotros nos
+            encargamos del resto.
           </p>
         </motion.div>
 
