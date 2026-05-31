@@ -134,6 +134,17 @@ export default function ServicesSection() {
             </motion.div>
           ))}
         </div>
+
+        <div className="text-center mt-10">
+          <motion.a
+            href="#contact"
+            whileHover={{ scale: 1.04 }}
+            whileTap={{ scale: 0.97 }}
+            className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-full shadow-sm hover:bg-primary/90 transition-colors duration-200"
+          >
+            Ver todos los servicios
+          </motion.a>
+        </div>
       </div>
     </section>
   );
