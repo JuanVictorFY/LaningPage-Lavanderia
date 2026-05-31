@@ -57,7 +57,7 @@ export default function FeaturesSection() {
           {/* ── Texto ── */}
           <div>
             <span className="inline-block text-sm font-bold text-primary tracking-widest uppercase mb-3">
-              ¿Por qué elegirnos?
+              Ventajas exclusivas
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-dark leading-tight mb-8">
               Calidad, puntualidad y compromiso en cada pedido
