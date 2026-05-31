@@ -128,7 +128,7 @@ export default function FeaturesSection() {
                   </div>
                   <div>
                     <p className="text-xs text-gray-500">Pedido listo</p>
-                    <p className="text-sm font-bold text-dark">Entrega en 2 h</p>
+                    <p className="text-sm font-bold text-dark">Entrega en 1 h</p>
                   </div>
                 </div>
               </motion.div>
