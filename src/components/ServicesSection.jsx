@@ -76,8 +76,8 @@ export default function ServicesSection() {
             Explora nuestros servicios
           </h2>
           <p className="mt-4 text-gray-500 max-w-xl mx-auto">
-            Desde lavado cotidiano hasta limpiezas especializadas — tenemos un servicio diseñado
-            para cada necesidad.
+            Desde lavado cotidiano hasta limpiezas especializadas y planchado profesional — tenemos
+            el servicio perfecto para cada prenda y cada necesidad.
           </p>
         </motion.div>
 
