@@ -25,6 +25,13 @@ const TESTIMONIALS = [
     rating: 5,
     text: "Estaba escéptica al principio, pero después de que eliminaron una mancha muy difícil de la ropa de mi hijo, quedé completamente convencida. Excelente precio y resultados aún mejores. Mi servicio de lavandería de cabecera.",
   },
+  {
+    name: "Andrés Herrera",
+    role: "Chef profesional",
+    avatar: "https://i.pravatar.cc/80?img=8",
+    rating: 5,
+    text: "Mis uniformes de chef necesitan cuidados especiales y Jireh entiende eso perfectamente. Las manchas de trabajo más complicadas desaparecen y las telas quedan como nuevas. Recomendados 100%.",
+  },
 ];
 
 const ALL_AVATARS = [
