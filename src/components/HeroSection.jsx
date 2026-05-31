@@ -152,7 +152,8 @@ export default function HeroSection() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-4/5">
                 <img
                   src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=600&q=80"
-                  alt="Persona feliz con ropa limpia"
+                  alt="Persona feliz con ropa limpia recién lavada"
+                  loading="lazy"
                   className="w-full h-full object-cover"
                 />
                 {/* Overlay suave */}
