@@ -74,7 +74,7 @@ export default function TestimonialsSection() {
             Lo que dicen
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">
-            Lo que dicen nuestros clientes felices
+            Más de 20,000 clientes satisfechos nos respaldan
           </h2>
         </motion.div>
 
