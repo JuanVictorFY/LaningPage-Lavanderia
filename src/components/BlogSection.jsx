@@ -5,7 +5,7 @@ import { useScrollAnimation } from "../hooks/useScrollAnimation";
 const POSTS = [
   {
     image: "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=600&q=80",
-    date: "29 Jul 2024",
+    date: "29 Jul 2025",
     author: "Admin",
     comments: 12,
     title: "5 consejos para mantener tu ropa como nueva después de cada lavado",
@@ -13,7 +13,7 @@ const POSTS = [
   },
   {
     image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-    date: "14 Ago 2024",
+    date: "14 Ago 2025",
     author: "Admin",
     comments: 8,
     title: "Cómo elegir el mejor servicio de limpieza en seco para telas delicadas",
@@ -21,7 +21,7 @@ const POSTS = [
   },
   {
     image: "https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?w=600&q=80",
-    date: "03 Sep 2024",
+    date: "03 Sep 2025",
     author: "Admin",
     comments: 21,
     title: "La guía definitiva para eliminar manchas difíciles en casa",
@@ -29,7 +29,7 @@ const POSTS = [
   },
   {
     image: "https://images.unsplash.com/photo-1545173168-9f1947eebb7f?w=600&q=80",
-    date: "18 Oct 2024",
+    date: "18 Oct 2025",
     author: "Admin",
     comments: 15,
     title: "Por qué la limpieza en seco prolonga la vida de tus prendas favoritas",
