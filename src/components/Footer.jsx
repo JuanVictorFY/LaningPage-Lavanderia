@@ -149,11 +149,11 @@ export default function Footer() {
 
             <div className="mt-6 space-y-2">
               <a
-                href="mailto:hola@jirah.com"
+                href="mailto:hola@jireh.com"
                 className="flex items-center gap-2 text-gray-400 hover:text-primary text-sm transition-colors"
               >
                 <Mail className="w-4 h-4 shrink-0" />
-                hola@jirah.com
+                hola@jireh.com
               </a>
               <p className="flex items-start gap-2 text-gray-400 text-sm">
                 <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
