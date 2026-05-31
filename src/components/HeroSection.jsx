@@ -129,7 +129,7 @@ export default function HeroSection() {
               {[
                 { value: "20K+", label: "Clientes felices" },
                 { value: "99%",  label: "Satisfacción" },
-                { value: "24 h", label: "Entrega express" },
+                { value: "12 h", label: "Entrega express" },
               ].map(({ value, label }) => (
                 <div key={label}>
                   <p className="text-3xl font-extrabold">{value}</p>
