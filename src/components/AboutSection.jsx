@@ -80,7 +80,7 @@ export default function AboutSection() {
               Nuestra historia
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-dark leading-tight mb-5">
-              Somos diferentes en la industria de la lavandería y limpieza
+              Más de 15 años cuidando tu ropa con pasión y experiencia
             </h2>
             <p className="text-gray-500 leading-relaxed mb-6">
               En <strong className="text-dark">Jireh</strong> combinamos tecnología de punta con
