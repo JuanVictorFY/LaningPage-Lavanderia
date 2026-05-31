@@ -95,8 +95,8 @@ export default function HeroSection() {
               custom={2} variants={textReveal} initial="hidden" animate="visible"
               className="text-white/80 text-lg leading-relaxed mb-8 max-w-md"
             >
-              En <strong className="text-white">Jireh</strong> combinamos tecnología y cuidado
-              artesanal para devolverte prendas impecables, a tiempo y en tu puerta.
+              En <strong className="text-white">Jireh</strong> combinamos tecnología moderna y
+              cuidado artesanal para devolverte prendas perfectas, puntuales y directo a tu puerta.
             </motion.p>
 
             <motion.div
