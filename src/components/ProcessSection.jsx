@@ -7,8 +7,8 @@ const STEPS = [
   {
     number: "01",
     icon: Phone,
-    title: "Llámanos",
-    description: "Haz tu pedido por teléfono, app o sitio web en segundos.",
+    title: "Solicita",
+    description: "Haz tu pedido por teléfono, app o sitio web en menos de 60 segundos.",
     color: "#2cc2d1",
     ringColor: "ring-primary/30",
     lightBg: "bg-primary/10",
