@@ -78,8 +78,9 @@ export default function Footer() {
               </span>
             </a>
             <p className="text-gray-400 text-sm leading-relaxed mb-5">
-              Lavandería y limpieza en seco profesional entregada en tu puerta. Miles de clientes
-              satisfechos cada día confían en Jireh.
+              Lavandería y limpieza en seco profesional a domicilio. Con más de 15 años de
+              experiencia y 20,000 clientes satisfechos, Jireh es tu aliado para prendas
+              perfectas.
             </p>
 
             <motion.a
@@ -94,14 +95,19 @@ export default function Footer() {
 
             {/* Redes sociales */}
             <div className="flex gap-3 mt-6">
-              {[Facebook, Twitter, Instagram, Youtube].map((Icon, i) => (
+              {[
+                { Icon: Facebook,  label: "Facebook" },
+                { Icon: Twitter,   label: "Twitter / X" },
+                { Icon: Instagram, label: "Instagram" },
+                { Icon: Youtube,   label: "YouTube" },
+              ].map(({ Icon, label }) => (
                 <motion.a
-                  key={i}
+                  key={label}
                   href="#"
                   whileHover={{ scale: 1.15, backgroundColor: "var(--color-primary)" }}
                   whileTap={{ scale: 0.9 }}
                   className="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center transition-colors duration-200"
-                  aria-label="Red social"
+                  aria-label={label}
                 >
                   <Icon className="w-4 h-4" />
                 </motion.a>
@@ -149,15 +155,18 @@ export default function Footer() {
 
             <div className="mt-6 space-y-2">
               <a
-                href="mailto:hola@jirah.com"
+                href="mailto:hola@jireh.com"
                 className="flex items-center gap-2 text-gray-400 hover:text-primary text-sm transition-colors"
               >
                 <Mail className="w-4 h-4 shrink-0" />
-                hola@jirah.com
+                hola@jireh.com
               </a>
               <p className="flex items-start gap-2 text-gray-400 text-sm">
                 <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
                 Av. Principal 123, Ciudad Limpia, CL 10001
+              </p>
+              <p className="text-gray-400 text-sm pl-6">
+                Lun–Sáb: 7:00 am – 9:00 pm
               </p>
             </div>
           </motion.div>
@@ -229,7 +238,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-gray-500 text-xs">
-            © {new Date().getFullYear()} Jireh. Todos los derechos reservados.
+            © {new Date().getFullYear()} Jireh Lavandería. Todos los derechos reservados.
           </p>
           <div className="flex gap-4">
             {["Política de privacidad", "Términos de uso", "Cookies"].map((link) => (
