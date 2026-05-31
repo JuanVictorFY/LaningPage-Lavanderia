@@ -98,7 +98,7 @@ export default function TestimonialsSection() {
               />
             ))}
             <div className="w-10 h-10 rounded-full ring-2 ring-white bg-primary flex items-center justify-center text-white text-xs font-bold">
-              +10k
+              +20k
             </div>
           </div>
         </motion.div>
