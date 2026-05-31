@@ -49,7 +49,7 @@ export default function BlogSection() {
   const { ref, isInView } = useScrollAnimation();
 
   return (
-    <section id="blog" className="py-24 bg-slate-50">
+    <section id="blog" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Encabezado */}
