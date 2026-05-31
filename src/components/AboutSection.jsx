@@ -77,7 +77,7 @@ export default function AboutSection() {
             transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1], delay: 0.1 }}
           >
             <span className="inline-block text-sm font-bold text-primary tracking-widest uppercase mb-3">
-              Nosotros
+              Nuestra historia
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-dark leading-tight mb-5">
               Somos diferentes en la industria de la lavandería y limpieza
