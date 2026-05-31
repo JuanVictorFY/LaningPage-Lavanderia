@@ -60,7 +60,7 @@ export default function FeaturesSection() {
               ¿Por qué elegirnos?
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-dark leading-tight mb-8">
-              Entrega puntual y la mejor calidad en lavandería
+              Calidad, puntualidad y compromiso en cada pedido
             </h2>
 
             <motion.ul
