@@ -89,6 +89,7 @@ export default function Navbar() {
               <motion.li key={label} custom={i} variants={linkVariant} initial="hidden" animate="visible">
                 <a
                   href={href}
+                  aria-current={activeSection === href.replace("#","") ? "page" : undefined}
                   className={`relative px-4 py-2 text-sm font-medium transition-colors duration-200 group ${activeSection === href.replace("#","") ? "text-primary font-semibold" : "text-gray-600 hover:text-primary"}`}
                 >
                   {label}
