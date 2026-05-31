@@ -90,6 +90,17 @@ export default function FeaturesSection() {
                 </motion.li>
               ))}
             </motion.ul>
+
+            <motion.a
+              href="#services"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.5, duration: 0.4 }}
+              className="inline-flex items-center mt-6 text-sm font-semibold text-primary hover:underline"
+            >
+              Ver todos los beneficios →
+            </motion.a>
           </div>
 
           {/* ── Imagen ── */}
