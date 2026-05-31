@@ -2,6 +2,9 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { WashingMachine, Phone, Menu, X } from "lucide-react";
 
+const PHONE_NUMBER = "1800-1234-1234";
+const PHONE_TEL = "tel:18001234567";
+
 const NAV_LINKS = [
   { label: "Inicio",    href: "#home" },
   { label: "Nosotros",  href: "#about" },
