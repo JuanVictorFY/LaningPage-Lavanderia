@@ -25,6 +25,13 @@ const TESTIMONIALS = [
     rating: 5,
     text: "Estaba escéptica al principio, pero después de que eliminaron una mancha muy difícil de la ropa de mi hijo, quedé completamente convencida. Excelente precio y resultados aún mejores. Mi servicio de lavandería de cabecera.",
   },
+  {
+    name: "Andrés Herrera",
+    role: "Chef profesional",
+    avatar: "https://i.pravatar.cc/80?img=8",
+    rating: 5,
+    text: "Mis uniformes de chef necesitan cuidados especiales y Jireh entiende eso perfectamente. Las manchas de trabajo más complicadas desaparecen y las telas quedan como nuevas. Recomendados 100%.",
+  },
 ];
 
 const ALL_AVATARS = [
@@ -33,6 +40,7 @@ const ALL_AVATARS = [
   "https://i.pravatar.cc/80?img=23",
   "https://i.pravatar.cc/80?img=32",
   "https://i.pravatar.cc/80?img=55",
+  "https://i.pravatar.cc/80?img=8",
 ];
 
 const slideVariant = {
@@ -52,7 +60,7 @@ export default function TestimonialsSection() {
   };
 
   return (
-    <section className="py-24 bg-white">
+    <section id="testimonials" className="py-24 bg-white">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Encabezado */}
@@ -64,10 +72,10 @@ export default function TestimonialsSection() {
           className="text-center mb-12"
         >
           <span className="inline-block text-sm font-bold text-primary tracking-widest uppercase mb-3">
-            Testimonios
+            Lo que dicen
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">
-            Lo que dicen nuestros clientes felices
+            Más de 20,000 clientes satisfechos nos respaldan
           </h2>
         </motion.div>
 
@@ -91,7 +99,7 @@ export default function TestimonialsSection() {
               />
             ))}
             <div className="w-10 h-10 rounded-full ring-2 ring-white bg-primary flex items-center justify-center text-white text-xs font-bold">
-              +10k
+              +20k
             </div>
           </div>
         </motion.div>
@@ -106,7 +114,7 @@ export default function TestimonialsSection() {
               initial="enter"
               animate="center"
               exit="exit"
-              className="bg-slate-50 rounded-3xl p-8 md:p-12 text-center relative shadow-sm"
+              className="bg-gray-50 rounded-3xl p-8 md:p-12 text-center relative shadow-sm"
             >
               <motion.div
                 initial={{ scale: 0 }}
