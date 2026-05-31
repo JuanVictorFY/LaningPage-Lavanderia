@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { PackageCheck, CalendarCheck, Clock, Star } from "lucide-react";
+import { PackageCheck, CalendarCheck, Clock, Star, Leaf } from "lucide-react";
 import { useScrollAnimation } from "../hooks/useScrollAnimation";
 
 const FEATURES = [
@@ -27,6 +27,12 @@ const FEATURES = [
     description:
       "Detergentes y técnicas de nivel profesional aseguran que cada prenda regresa en condiciones impecables.",
   },
+  {
+    icon: Leaf,
+    title: "Eco-amigable",
+    description:
+      "Usamos detergentes biodegradables y optimizamos el uso de agua para cuidar tus prendas y el planeta al mismo tiempo.",
+  },
 ];
 
 const listVariant = {
@@ -51,10 +57,10 @@ export default function FeaturesSection() {
           {/* ── Texto ── */}
           <div>
             <span className="inline-block text-sm font-bold text-primary tracking-widest uppercase mb-3">
-              ¿Por qué elegirnos?
+              Ventajas exclusivas
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-dark leading-tight mb-8">
-              Entrega puntual y la mejor calidad en lavandería
+              Calidad, puntualidad y compromiso en cada pedido
             </h2>
 
             <motion.ul
@@ -84,6 +90,17 @@ export default function FeaturesSection() {
                 </motion.li>
               ))}
             </motion.ul>
+
+            <motion.a
+              href="#services"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.5, duration: 0.4 }}
+              className="inline-flex items-center mt-6 text-sm font-semibold text-primary hover:underline"
+            >
+              Ver todos los beneficios →
+            </motion.a>
           </div>
 
           {/* ── Imagen ── */}
@@ -105,7 +122,7 @@ export default function FeaturesSection() {
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.5 }}
                   src="https://images.unsplash.com/photo-1521656958802-c50e5a3bde90?w=600&q=80"
-                  alt="Cliente feliz con ropa limpia de Jireh"
+                  alt="Cliente satisfecha con ropa perfectamente limpia y doblada de Jireh"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -122,7 +139,7 @@ export default function FeaturesSection() {
                   </div>
                   <div>
                     <p className="text-xs text-gray-500">Pedido listo</p>
-                    <p className="text-sm font-bold text-dark">Entrega en 2 h</p>
+                    <p className="text-sm font-bold text-dark">Entrega en 1 h</p>
                   </div>
                 </div>
               </motion.div>

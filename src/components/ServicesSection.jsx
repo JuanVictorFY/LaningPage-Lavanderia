@@ -34,6 +34,16 @@ const SERVICES = [
     accent: "#EC4899",
     glow: "rgba(236,72,153,0.22)",
   },
+  {
+    icon: WashingMachine,
+    title: "Planchado profesional",
+    description:
+      "Acabado impecable para cada prenda. Nuestro servicio de planchado mantiene tus uniformes y ropa formal perfectos para cualquier ocasión.",
+    iconBg:  "bg-blue-100",
+    iconColor: "text-blue-500",
+    accent: "#3B82F6",
+    glow: "rgba(59,130,246,0.22)",
+  },
 ];
 
 const cardVariant = {
@@ -48,7 +58,7 @@ export default function ServicesSection() {
   const { ref, isInView } = useScrollAnimation();
 
   return (
-    <section id="services" className="py-24 bg-slate-50">
+    <section id="services" className="py-24 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Encabezado */}
@@ -63,16 +73,16 @@ export default function ServicesSection() {
             Lo que ofrecemos
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">
-            Explora nuestros servicios
+            Nuestros servicios de lavandería
           </h2>
           <p className="mt-4 text-gray-500 max-w-xl mx-auto">
-            Desde lavado cotidiano hasta limpiezas especializadas — tenemos un servicio diseñado
-            para cada necesidad.
+            Desde lavado cotidiano hasta limpiezas especializadas y planchado profesional — tenemos
+            el servicio perfecto para cada prenda y cada necesidad.
           </p>
         </motion.div>
 
         {/* Tarjetas */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {SERVICES.map((svc, i) => (
             <motion.div
               key={svc.title}
@@ -82,9 +92,9 @@ export default function ServicesSection() {
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
               whileHover={{
-                y: -10,
-                boxShadow: `0 20px 48px ${svc.glow}`,
-                transition: { duration: 0.25 },
+                y: -8,
+                boxShadow: `0 24px 56px ${svc.glow}`,
+                transition: { duration: 0.22 },
               }}
               className={`relative bg-white rounded-3xl p-8 shadow-sm flex flex-col items-center text-center transition-shadow duration-300 ${
                 svc.featured ? "ring-2 ring-primary/30" : ""
@@ -123,6 +133,17 @@ export default function ServicesSection() {
               </motion.a>
             </motion.div>
           ))}
+        </div>
+
+        <div className="text-center mt-10">
+          <motion.a
+            href="#contact"
+            whileHover={{ scale: 1.04 }}
+            whileTap={{ scale: 0.97 }}
+            className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-full shadow-sm hover:bg-primary/90 transition-colors duration-200"
+          >
+            Ver todos los servicios
+          </motion.a>
         </div>
       </div>
     </section>
