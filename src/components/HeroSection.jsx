@@ -127,7 +127,7 @@ export default function HeroSection() {
               className="flex flex-wrap gap-8 mt-12 pt-8 border-t border-white/20"
             >
               {[
-                { value: "15K+", label: "Clientes felices" },
+                { value: "20K+", label: "Clientes felices" },
                 { value: "99%",  label: "Satisfacción" },
                 { value: "24 h", label: "Entrega express" },
               ].map(({ value, label }) => (
