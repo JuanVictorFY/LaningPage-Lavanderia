@@ -71,7 +71,7 @@ export default function TestimonialsSection() {
           className="text-center mb-12"
         >
           <span className="inline-block text-sm font-bold text-primary tracking-widest uppercase mb-3">
-            Testimonios
+            Lo que dicen
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-dark">
             Lo que dicen nuestros clientes felices
