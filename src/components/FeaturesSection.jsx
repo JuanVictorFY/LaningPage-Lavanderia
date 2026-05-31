@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { PackageCheck, CalendarCheck, Clock, Star } from "lucide-react";
+import { PackageCheck, CalendarCheck, Clock, Star, Leaf } from "lucide-react";
 import { useScrollAnimation } from "../hooks/useScrollAnimation";
 
 const FEATURES = [
@@ -26,6 +26,12 @@ const FEATURES = [
     title: "Calidad premium",
     description:
       "Detergentes y técnicas de nivel profesional aseguran que cada prenda regresa en condiciones impecables.",
+  },
+  {
+    icon: Leaf,
+    title: "Eco-amigable",
+    description:
+      "Usamos detergentes biodegradables y optimizamos el uso de agua para cuidar tus prendas y el planeta al mismo tiempo.",
   },
 ];
 
