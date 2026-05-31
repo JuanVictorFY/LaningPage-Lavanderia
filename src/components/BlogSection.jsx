@@ -27,6 +27,14 @@ const POSTS = [
     title: "La guía definitiva para eliminar manchas difíciles en casa",
     slug: "#",
   },
+  {
+    image: "https://images.unsplash.com/photo-1545173168-9f1947eebb7f?w=600&q=80",
+    date: "18 Oct 2024",
+    author: "Admin",
+    comments: 15,
+    title: "Por qué la limpieza en seco prolonga la vida de tus prendas favoritas",
+    slug: "#",
+  },
 ];
 
 const cardVariant = {
