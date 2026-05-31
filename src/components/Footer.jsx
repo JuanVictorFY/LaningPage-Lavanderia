@@ -95,14 +95,19 @@ export default function Footer() {
 
             {/* Redes sociales */}
             <div className="flex gap-3 mt-6">
-              {[Facebook, Twitter, Instagram, Youtube].map((Icon, i) => (
+              {[
+                { Icon: Facebook,  label: "Facebook" },
+                { Icon: Twitter,   label: "Twitter / X" },
+                { Icon: Instagram, label: "Instagram" },
+                { Icon: Youtube,   label: "YouTube" },
+              ].map(({ Icon, label }) => (
                 <motion.a
-                  key={i}
+                  key={label}
                   href="#"
                   whileHover={{ scale: 1.15, backgroundColor: "var(--color-primary)" }}
                   whileTap={{ scale: 0.9 }}
                   className="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center transition-colors duration-200"
-                  aria-label="Red social"
+                  aria-label={label}
                 >
                   <Icon className="w-4 h-4" />
                 </motion.a>
