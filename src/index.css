@@ -29,3 +29,8 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-primary-dark);
 }
+
+::selection {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
