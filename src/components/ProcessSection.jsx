@@ -58,7 +58,7 @@ function AnimatedLine({ isInView }) {
   }, [isInView, progress]);
 
   return (
-    <div className="hidden lg:block absolute top-14 left-[12.5%] right-[12.5%] h-px bg-gray-200 overflow-hidden z-0">
+    <div className="hidden lg:block absolute top-14 left-[12.5%] right-[12.5%] h-0.5 bg-gray-200 overflow-hidden z-0">
       <motion.div style={{ width }} className="h-full bg-primary/50 origin-left" />
     </div>
   );
