@@ -66,7 +66,7 @@ export default function Navbar() {
               <WashingMachine className="w-5 h-5 text-white" />
             </motion.div>
             <span className="text-xl font-extrabold text-dark tracking-tight">
-              Jireh<span className="text-primary">.</span>
+              {SITE_NAME}<span className="text-primary">.</span>
             </span>
           </motion.a>
 
