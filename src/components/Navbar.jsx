@@ -2,6 +2,10 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { WashingMachine, Phone, Menu, X } from "lucide-react";
 
+const PHONE_NUMBER = "1800-1234-1234";
+const PHONE_TEL = "tel:18001234567";
+const SITE_NAME = "Jireh";
+
 const NAV_LINKS = [
   { label: "Inicio",    href: "#home" },
   { label: "Nosotros",  href: "#about" },
@@ -24,13 +28,26 @@ const linkVariant = {
 };
 
 export default function Navbar() {
-  const [scrolled,    setScrolled]    = useState(false);
-  const [mobileOpen,  setMobileOpen]  = useState(false);
+  const [scrolled,       setScrolled]       = useState(false);
+  const [mobileOpen,     setMobileOpen]     = useState(false);
+  const [activeSection,  setActiveSection]  = useState("home");
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    const ids = NAV_LINKS.map((l) => l.href.replace("#", ""));
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => { if (e.isIntersecting) setActiveSection(e.target.id); });
+      },
+      { rootMargin: "-40% 0px -55% 0px" }
+    );
+    ids.forEach((id) => { const el = document.getElementById(id); if (el) observer.observe(el); });
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -40,8 +57,8 @@ export default function Navbar() {
       animate="visible"
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-white/96 backdrop-blur-lg shadow-[0_2px_24px_rgba(44,194,209,0.12)]"
-          : "bg-white/80 backdrop-blur-sm"
+          ? "bg-white/96 backdrop-blur-lg shadow-[0_2px_24px_rgba(44,194,209,0.14)]"
+          : "bg-white/85 backdrop-blur-md"
       }`}
     >
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -62,7 +79,7 @@ export default function Navbar() {
               <WashingMachine className="w-5 h-5 text-white" />
             </motion.div>
             <span className="text-xl font-extrabold text-dark tracking-tight">
-              Jireh<span className="text-primary">.</span>
+              {SITE_NAME}<span className="text-primary">.</span>
             </span>
           </motion.a>
 
@@ -72,7 +89,8 @@ export default function Navbar() {
               <motion.li key={label} custom={i} variants={linkVariant} initial="hidden" animate="visible">
                 <a
                   href={href}
-                  className="relative px-4 py-2 text-sm font-medium text-gray-600 hover:text-primary transition-colors duration-200 group"
+                  aria-current={activeSection === href.replace("#","") ? "page" : undefined}
+                  className={`relative px-4 py-2 text-sm font-medium transition-colors duration-200 group ${activeSection === href.replace("#","") ? "text-primary font-semibold" : "text-gray-600 hover:text-primary"}`}
                 >
                   {label}
                   <span className="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 w-0 bg-primary rounded-full transition-all duration-300 group-hover:w-4/5" />

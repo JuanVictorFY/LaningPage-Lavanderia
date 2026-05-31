@@ -15,7 +15,7 @@ const BUBBLES = [
 ];
 
 /* Palabras que rotan en el título */
-const ROTATING_WORDS = ["Ropa", "Ropa de Cama", "Uniformes", "Cortinas"];
+const ROTATING_WORDS = ["Ropa", "Ropa de Cama", "Uniformes", "Cortinas", "Edredones"];
 
 const textReveal = {
   hidden:  { opacity: 0, y: 32 },
@@ -49,8 +49,8 @@ export default function HeroSection() {
   return (
     <section
       id="home"
+      aria-label="Sección principal de Jireh Lavandería"
       className="relative min-h-screen bg-primary overflow-hidden flex items-center pt-20"
-
       onMouseMove={handleMouseMove}
     >
       {/* Burbujas animadas */}
@@ -95,8 +95,8 @@ export default function HeroSection() {
               custom={2} variants={textReveal} initial="hidden" animate="visible"
               className="text-white/80 text-lg leading-relaxed mb-8 max-w-md"
             >
-              En <strong className="text-white">Jireh</strong> combinamos tecnología y cuidado
-              artesanal para devolverte prendas impecables, a tiempo y en tu puerta.
+              En <strong className="text-white">Jireh</strong> combinamos tecnología moderna y
+              cuidado artesanal para devolverte prendas perfectas, puntuales y directo a tu puerta.
             </motion.p>
 
             <motion.div
@@ -127,9 +127,9 @@ export default function HeroSection() {
               className="flex flex-wrap gap-8 mt-12 pt-8 border-t border-white/20"
             >
               {[
-                { value: "15K+", label: "Clientes felices" },
+                { value: "20K+", label: "Clientes felices" },
                 { value: "99%",  label: "Satisfacción" },
-                { value: "24 h", label: "Entrega express" },
+                { value: "12 h", label: "Entrega express" },
               ].map(({ value, label }) => (
                 <div key={label}>
                   <p className="text-3xl font-extrabold">{value}</p>
@@ -152,7 +152,8 @@ export default function HeroSection() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-4/5">
                 <img
                   src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=600&q=80"
-                  alt="Persona feliz con ropa limpia"
+                  alt="Persona feliz con ropa limpia recién lavada"
+                  loading="lazy"
                   className="w-full h-full object-cover"
                 />
                 {/* Overlay suave */}
