@@ -92,9 +92,9 @@ export default function ServicesSection() {
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
               whileHover={{
-                y: -10,
-                boxShadow: `0 20px 48px ${svc.glow}`,
-                transition: { duration: 0.25 },
+                y: -8,
+                boxShadow: `0 24px 56px ${svc.glow}`,
+                transition: { duration: 0.22 },
               }}
               className={`relative bg-white rounded-3xl p-8 shadow-sm flex flex-col items-center text-center transition-shadow duration-300 ${
                 svc.featured ? "ring-2 ring-primary/30" : ""
