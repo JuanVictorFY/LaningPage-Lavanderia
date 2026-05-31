@@ -15,7 +15,7 @@ const BUBBLES = [
 ];
 
 /* Palabras que rotan en el título */
-const ROTATING_WORDS = ["Ropa", "Ropa de Cama", "Uniformes", "Cortinas"];
+const ROTATING_WORDS = ["Ropa", "Ropa de Cama", "Uniformes", "Cortinas", "Edredones"];
 
 const textReveal = {
   hidden:  { opacity: 0, y: 32 },
