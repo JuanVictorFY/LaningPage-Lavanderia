@@ -78,8 +78,9 @@ export default function Footer() {
               </span>
             </a>
             <p className="text-gray-400 text-sm leading-relaxed mb-5">
-              Lavandería y limpieza en seco profesional entregada en tu puerta. Miles de clientes
-              satisfechos cada día confían en Jireh.
+              Lavandería y limpieza en seco profesional a domicilio. Con más de 15 años de
+              experiencia y 20,000 clientes satisfechos, Jireh es tu aliado para prendas
+              perfectas.
             </p>
 
             <motion.a
