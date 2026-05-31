@@ -6,6 +6,7 @@ const PERKS = [
   "Productos de limpieza ecológicos y respetuosos con el medio ambiente",
   "Personal certificado y con amplia experiencia en lavandería",
   "Recogida y entrega gratuita en tu puerta",
+  "Seguimiento en tiempo real de tu pedido desde la app",
 ];
 
 const containerVariant = {
